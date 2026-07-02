@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netflix Interactive Prototype</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<nav>
+<h1 class="logo">NETFLIX</h1>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#movies">Movies</a></li>
+<li><a href="#login">Login</a></li>
+</ul>
+
+<button onclick="login()">Sign In</button>
+
+</nav>
+</header>
+
+<section id="home" class="hero">
+
+<h2>Unlimited Movies, TV Shows and More</h2>
+
+<p>Watch anywhere. Cancel anytime.</p>
+
+<button onclick="scrollMovies()">Get Started</button>
+
+</section>
+
+<section id="movies" class="movies">
+
+<h2>Trending Movies</h2>
+
+<div class="cards">
+
+<div class="card" onclick="playMovie('Movie 1')">Movie 1</div>
+
+<div class="card" onclick="playMovie('Movie 2')">Movie 2</div>
+
+<div class="card" onclick="playMovie('Movie 3')">Movie 3</div>
+
+<div class="card" onclick="playMovie('Movie 4')">Movie 4</div>
+
+<div class="card" onclick="playMovie('Movie 5')">Movie 5</div>
+
+<div class="card" onclick="playMovie('Movie 6')">Movie 6</div>
+
+</div>
+
+</section>
+
+<section id="login" class="login">
+
+<h2>Login</h2>
+
+<input placeholder="Email">
+
+<input placeholder="Password" type="password">
+
+<button onclick="login()">Login</button>
+
+</section>
+
+<footer>
+
+<p>Netflix Interactive Prototype</p>
+
+<p>Created by Ezhilamudhan P S</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
